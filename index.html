@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123D65">
+  <meta name="description" content="RĒX Commerce Advisory | راهنمای بازرگانی شهنشاه">
+  <title>RĒX Commerce Advisory</title>
+  <img src="assets/images/logo.svg" alt="RĒX">
+  <link rel="icon" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    const savedLanguage = localStorage.getItem("rex-language");
+    const browserLanguage = navigator.language || "en";
+    const language = savedLanguage ||
+      (browserLanguage.toLowerCase().startsWith("fa") ? "fa" : "en");
+
+    window.location.replace(
+      language === "fa" ? "fa/index.html" : "en/index.html"
+    );
+  </script>
+</head>
+<body class="loading-page">
+  <main class="loading-container">
+    <div class="brand-symbol">RĒX</div>
+    <div class="loading-line"></div>
+    <p>RĒX Commerce Advisory</p>
+    <span>Loading...</span>
+
+    <noscript>
+      <p>
+        <a href="fa/index.html">فارسی</a> |
+        <a href="en/index.html">English</a>
+      </p>
+    </noscript>
+  </main>
+</body>
+</html>
